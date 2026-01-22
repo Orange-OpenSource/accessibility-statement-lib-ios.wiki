@@ -18,4 +18,4 @@ You may also need to refer to [some ongoing discussions](https://github.com/Oran
 # Wiki sections
 
 * [Frequently Asked Question](https://github.com/Orange-OpenSource/accessibility-statement-lib-ios/wiki/0-%E2%80%90-FAQ-(Frequently-Asked-Questions))
-* [How to make release of Swift Package](https://github.com/Orange-OpenSource/accessibility-statement-lib-ios/wiki/11-%E2%80%90-How-to-make-release-of-Swift-Package)
+* [How to make release of Swift Package](https://github.com/Orange-OpenSource/accessibility-statement-lib-ios/wiki/1-%E2%80%90-How-to-make-release-of-Swift-Package)
