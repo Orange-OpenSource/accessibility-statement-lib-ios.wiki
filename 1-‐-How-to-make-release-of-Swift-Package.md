@@ -114,24 +114,24 @@ Co-authored-by: Tayeb Sedraia <tayeb.sedraia@orange.com>
 > Keep in mind the project uses GitHub immutable release: when the release is done the tag will be blocked
 > and the associated release won't be editable. The tag won't be usable then.
 
-- Define the ZIP archive of the documentation by compressing all doccarchives files into one ZIP, and add it in artifact. The doccarchives to compress must be exported from the Xcode pane after documentation build. Name the archive *doccarchive.zip*.
+- Define the ZIP archive of the documentation by compressing all doccarchives files into one ZIP, and add it in artifact. The doccarchives to compress must be exported from the Xcode pane after documentation build. Name the archive *DeclarationAccessibility.doccarchive.zip*.
 
-- (optional but recommended) Sign the archive with GPG to get the doccarchive.zip.asc file
+- (optional but recommended) Sign the archive with GPG to get the DeclarationAccessibility.doccarchive.zip.asc file
 
 ```shell
-gpg --armor --detach-sign doccarchive.zip
+gpg --armor --detach-sign DeclarationAccessibility.doccarchive.zip
 # Or if you have several keys, choose the one you need
-# gpg --local-user KEY_ID --armor --detach-sign doccarchive.zip
+# gpg --local-user KEY_ID --armor --detach-sign DeclarationAccessibility.doccarchive.zip
 ```
 
 - Clone the [wiki](https://github.com/Orange-OpenSource/accessibility-statement-lib-ios/wiki) (available at https://github.com/Orange-OpenSource/accessibility-statement-lib-ios.wiki.git), compress its content as ZIP, rename to *wiki.zip*
 
-- (optional but recommended) Sign the archive with GPG to get the wiki.zip.asc file
+- (optional but recommended) Sign the archive with GPG to get the accessibility-statement-lib-ios.wiki.zip.asc file
 
 ```shell
 gpg --armor --detach-sign wiki.zip
 # Or if you have several keys, choose the one you need
-# gpg --local-user KEY_ID --armor --detach-sign wiki.zip
+# gpg --local-user KEY_ID --armor --detach-sign accessibility-statement-lib-ios.wiki.zip
 ```
 
 - Go to [GitHub Releases](https://github.com/Orange-OpenSource/accessibility-statement-lib-ios/releases).
