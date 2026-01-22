@@ -5,7 +5,7 @@ Here are all the steps to follow when releasing a new version of OUDS iOS.
 - [Make earlier release](#make-earlier-release-alpha-beta-release-candidate)
 - [Prepare release](#prepare-release)
 - [Release](#release)
-  * [Update Git main branch](#update-git-main-branch)
+  * [Update Git master branch](#update-git-master-branch)
   * [Publish release to GitHub](#publish-release-to-github)
 - [Prepare Next Release](#prepare-next-release)
 
