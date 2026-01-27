@@ -129,9 +129,17 @@ gpg --armor --detach-sign DeclarationAccessibility.doccarchive.zip
 - (optional but recommended) Sign the archive with GPG to get the accessibility-statement-lib-ios.wiki.zip.asc file
 
 ```shell
-gpg --armor --detach-sign wiki.zip
+gpg --armor --detach-sign accessibility-statement-lib-ios.wiki.zip
 # Or if you have several keys, choose the one you need
 # gpg --local-user KEY_ID --armor --detach-sign accessibility-statement-lib-ios.wiki.zip
+```
+
+- (optional but recommended) Download the content of gh-branch as ZIP, sign the archive with GPG to get the accessibility-statement-lib-ios-gh-pages.zip.asc file
+
+```shell
+gpg --armor --detach-sign accessibility-statement-lib-ios-gh-pages.zip
+# Or if you have several keys, choose the one you need
+# gpg --local-user KEY_ID --armor --detach-sign accessibility-statement-lib-ios-gh-pages.zip
 ```
 
 - Go to [GitHub Releases](https://github.com/Orange-OpenSource/accessibility-statement-lib-ios/releases).
