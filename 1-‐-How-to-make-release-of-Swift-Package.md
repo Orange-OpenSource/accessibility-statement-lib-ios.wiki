@@ -1,6 +1,6 @@
 ## Steps
 
-Here are all the steps to follow when releasing a new version of OUDS iOS.
+Here are all the steps to follow when releasing a new version of accessibility-statement-lib iOS.
 
 - [Make earlier release](#make-earlier-release-alpha-beta-release-candidate)
 - [Prepare release](#prepare-release)
@@ -33,7 +33,7 @@ The *snapshot* tag (x.y.z-SNAPSHOT) is not used in this project, only *SNAPSHOT*
 > We use here CLI for Git operations, but of course you are free to use GUI tools.
 > Below are explained the steps and main things to do.
 
-- Create a branch named `prepare-release` to prepare the new release for OUDS iOS version X.Y.Z.
+- Create a branch named `prepare-release` to prepare the new release for accessibility-statement-lib iOS version X.Y.Z.
 
     ```shell
     git checkout -b prepare-release develop
